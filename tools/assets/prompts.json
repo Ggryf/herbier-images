@@ -21,11 +21,14 @@
   {
    "id": "lune-astre",
    "kind": "lune",
-   "prompt": "a cute glowing full moon with soft craters and a gentle sleepy smiling face, pale silver and cream, soft halo, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "a glowing full moon, round pale silver and cream disc with soft grey craters, gentle magical glow, simple and cute, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, centered, whole object visible, no face, no person, no text, isolated on a plain dark night blue background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 256
+   "size": 256,
+   "init": "init/lune-astre.png",
+   "strength": 0.45,
+   "steps": 8
   },
   {
    "id": "lune-prisme",
@@ -74,5 +77,8 @@
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 0
+ "variant_offset": 10,
+ "only": [
+  "lune-astre"
+ ]
 }
