@@ -1,0 +1,78 @@
+{
+ "model": "SimianLuo/LCM_Dreamshaper_v7",
+ "steps": 6,
+ "guidance": 8.0,
+ "seeds": [
+  7,
+  77,
+  777,
+  7777
+ ],
+ "assets": [
+  {
+   "id": "lune-nuit",
+   "kind": "fond",
+   "prompt": "a magical night sky above a sleeping enchanted garden, deep blue and violet, many tiny twinkling stars, soft wispy glowing clouds, no moon, vertical composition, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "w": 384,
+   "h": 512,
+   "cut": false,
+   "size": 512
+  },
+  {
+   "id": "lune-astre",
+   "kind": "lune",
+   "prompt": "a cute glowing full moon with soft craters and a gentle sleepy smiling face, pale silver and cream, soft halo, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "lune-prisme",
+   "kind": "lune",
+   "prompt": "a long clear magical crystal glass prism bar with sharp facets, pale blue glass full of light, tiny sparkles, horizontal, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 256,
+   "cut": true,
+   "size": 384,
+   "init": "init/lune-prisme.png",
+   "strength": 0.5,
+   "steps": 8
+  },
+  {
+   "id": "lune-cristal",
+   "kind": "lune",
+   "prompt": "a clear faceted magic crystal gem, white and pale lavender glass, inner light and sparkles, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256,
+   "init": "init/lune-cristal.png",
+   "strength": 0.5,
+   "steps": 8
+  },
+  {
+   "id": "lune-alambic",
+   "kind": "lune",
+   "prompt": "an alchemist glass alembic flask with a round glass bulb, a long glass neck and a small copper stand, softly glowing, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 384,
+   "h": 512,
+   "cut": true,
+   "size": 384,
+   "init": "init/lune-alambic.png",
+   "strength": 0.5,
+   "steps": 8
+  },
+  {
+   "id": "lune-nuage",
+   "kind": "lune",
+   "prompt": "a small fluffy night cloud, soft blue grey and lavender, cute rounded puffs, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 384,
+   "cut": true,
+   "size": 256
+  }
+ ],
+ "note": "Troisième passe : 4 images, variantes 5 à 8.",
+ "variant_offset": 0
+}

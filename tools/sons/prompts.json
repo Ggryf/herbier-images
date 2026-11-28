@@ -1,0 +1,155 @@
+{
+ "model": "stabilityai/stable-audio-open-small",
+ "steps": 8,
+ "seeds": [
+  3,
+  42
+ ],
+ "items": [
+  {
+   "id": "tap",
+   "kind": "sfx",
+   "prompt": "soft wooden user interface click, one short tap",
+   "seconds": 1
+  },
+  {
+   "id": "tab",
+   "kind": "sfx",
+   "prompt": "gentle magical whoosh with a tiny chime, game menu transition",
+   "seconds": 1.5
+  },
+  {
+   "id": "open",
+   "kind": "sfx",
+   "prompt": "soft paper swoosh, opening a menu panel",
+   "seconds": 1
+  },
+  {
+   "id": "close",
+   "kind": "sfx",
+   "prompt": "soft short swoosh, closing a menu panel",
+   "seconds": 1
+  },
+  {
+   "id": "coin",
+   "kind": "sfx",
+   "prompt": "bright gold coins clinking, small reward jingle",
+   "seconds": 1.5
+  },
+  {
+   "id": "plant",
+   "kind": "sfx",
+   "prompt": "planting a seed in soft garden soil, gentle dirt thud",
+   "seconds": 1.5
+  },
+  {
+   "id": "water",
+   "kind": "sfx",
+   "prompt": "watering can pouring water on garden plants",
+   "seconds": 2
+  },
+  {
+   "id": "harvest",
+   "kind": "sfx",
+   "prompt": "plucking a plant out of the soil with a cheerful pop",
+   "seconds": 1.5
+  },
+  {
+   "id": "splash",
+   "kind": "sfx",
+   "prompt": "small liquid splash into a cauldron",
+   "seconds": 1.5
+  },
+  {
+   "id": "bubble",
+   "kind": "sfx",
+   "prompt": "single bubble popping in a thick potion",
+   "seconds": 1
+  },
+  {
+   "id": "stir",
+   "kind": "sfx",
+   "prompt": "wooden spoon stirring thick liquid in a metal pot",
+   "seconds": 1.5
+  },
+  {
+   "id": "fire",
+   "kind": "sfx",
+   "prompt": "fire flaring up with crackling embers",
+   "seconds": 2
+  },
+  {
+   "id": "magic",
+   "kind": "sfx",
+   "prompt": "magical sparkle chime, fairy dust",
+   "seconds": 1.5
+  },
+  {
+   "id": "perfect",
+   "kind": "sfx",
+   "prompt": "short triumphant magical harp arpeggio, success",
+   "seconds": 3
+  },
+  {
+   "id": "star",
+   "kind": "sfx",
+   "prompt": "single bright bell ding, reward",
+   "seconds": 1
+  },
+  {
+   "id": "fail",
+   "kind": "sfx",
+   "prompt": "soft gentle low disappointed tone",
+   "seconds": 1.5
+  },
+  {
+   "id": "unlock",
+   "kind": "sfx",
+   "prompt": "magical success fanfare with chimes and harp",
+   "seconds": 3
+  },
+  {
+   "id": "page",
+   "kind": "sfx",
+   "prompt": "turning a page of an old book",
+   "seconds": 1
+  },
+  {
+   "id": "meow",
+   "kind": "sfx",
+   "prompt": "cute small cat meow",
+   "seconds": 1.5
+  },
+  {
+   "id": "purr",
+   "kind": "sfx",
+   "prompt": "cat purring softly",
+   "seconds": 2.5
+  },
+  {
+   "id": "sparkle",
+   "kind": "sfx",
+   "prompt": "light twinkling sparkles",
+   "seconds": 1.5
+  },
+  {
+   "id": "musique-titre",
+   "kind": "musique",
+   "prompt": "cozy whimsical fantasy music box and harp melody, calm and warm, 80 BPM",
+   "seconds": 11
+  },
+  {
+   "id": "musique-jardin",
+   "kind": "musique",
+   "prompt": "gentle acoustic guitar and soft flute, peaceful cozy garden music, 90 BPM",
+   "seconds": 11
+  },
+  {
+   "id": "musique-chaudron",
+   "kind": "musique",
+   "prompt": "mysterious soft celesta and pizzicato strings, magical potion brewing, calm, 85 BPM",
+   "seconds": 11
+  }
+ ],
+ "note": "Première passe (relance plus rapide) : 21 bruitages et 3 musiques, 2 variantes."
+}

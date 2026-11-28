@@ -1,0 +1,72 @@
+# Génère les images du jeu avec un modèle open source, sur les machines gratuites de GitHub.
+# Se lance quand on pousse sur main un changement dans tools/assets/ (ou à la main : onglet Actions).
+# Les images sont ensuite déposées dans assets/gen/ sur cette même branche.
+name: Générer les images
+
+on:
+  push:
+    branches: [main]
+    paths: ['tools/assets/**', '.github/workflows/assets.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: assets
+  cancel-in-progress: true
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer le modèle et les outils
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet diffusers==0.31.0 transformers==4.46.3 accelerate pillow "rembg[cpu]==2.0.59"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.u2net
+          key: modeles-lcm-dreamshaper-v7-isnet
+      - name: Générer
+        # Arrêt propre avant la limite de la machine, pour garder les images déjà prêtes
+        timeout-minutes: 45
+        continue-on-error: true
+        run: python tools/assets/generate.py --shard ${{ matrix.shard }} --of 8 --out out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          if-no-files-found: ignore
+          name: images-${{ matrix.shard }}
+          path: out/final
+
+  deposer:
+    needs: generer
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dl
+      - name: Déposer les images dans le dépôt
+        run: |
+          mkdir -p assets/gen
+          find dl -name '*.webp' -exec cp {} assets/gen/ \;
+          ls assets/gen | wc -l
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/gen
+          git commit -m "Images générées par LCM Dreamshaper v7 (GitHub Actions)" || echo "Rien de nouveau"
+          git push

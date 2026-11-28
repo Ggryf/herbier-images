@@ -1,0 +1,117 @@
+# Génère les bruitages et musiques avec Stable Audio Open Small, sur les machines gratuites de GitHub.
+# Se lance quand on pousse sur main un changement dans tools/sons/ (ou à la main : onglet Actions).
+# Il faut le secret HF_TOKEN (jeton Hugging Face d'un compte qui a accepté la licence du modèle).
+name: Générer les sons
+
+on:
+  push:
+    branches: [main]
+    paths: ['tools/sons/**', '.github/workflows/sons.yml']
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Sons à refaire, séparés par des virgules (vide = tous)'
+        default: ''
+      seeds:
+        description: 'Graines, séparées par des virgules (vide = celles de prompts.json)'
+        default: ''
+      offset:
+        description: 'Numéro de la première variante (pour ne pas écraser les anciennes)'
+        default: ''
+      machines:
+        description: 'Nombre de machines (1 à 8)'
+        default: '8'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sons
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+      of: ${{ steps.p.outputs.of }}
+    steps:
+      - id: p
+        env:
+          N: ${{ inputs.machines || '8' }}
+        run: |
+          n=$(( N < 1 ? 1 : (N > 8 ? 8 : N) ))
+          echo "of=$n" >> "$GITHUB_OUTPUT"
+          echo "shards=[$(seq -s, 0 $((n-1)))]" >> "$GITHUB_OUTPUT"
+
+  generer:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      IDS: ${{ inputs.ids || '' }}
+      SEEDS: ${{ inputs.seeds || '' }}
+      OFFSET: ${{ inputs.offset || '' }}
+    steps:
+      - name: Vérifier le jeton Hugging Face
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::error::Le secret HF_TOKEN est absent : ajoute-le dans Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          # Le jeton a-t-il accès au modèle (licence acceptée) ?
+          code=$(curl -s -o /dev/null -w '%{http_code}' -L -H "Authorization: Bearer $HF_TOKEN" \
+            https://huggingface.co/stabilityai/stable-audio-open-small/resolve/main/model_config.json)
+          echo "Accès au modèle : HTTP $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::Le jeton n'a pas accès au modèle (HTTP $code). Connecte-toi sur huggingface.co, ouvre https://huggingface.co/stabilityai/stable-audio-open-small et accepte la licence (formulaire « Agree and access repository »), puis relance."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Installer le modèle et les outils
+        run: |
+          pip install --quiet torch==2.5.1 torchaudio==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet stable-audio-tools==0.0.19 "numpy<2" soundfile transformers==4.46.3 torch==2.5.1 torchaudio==2.5.1 torchvision==0.20.1 --extra-index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: modele-stable-audio-open-small
+      - name: Générer
+        # Arrêt propre avant la limite de la machine, pour garder les sons déjà prêts
+        timeout-minutes: 70
+        continue-on-error: true
+        run: python tools/sons/generate.py --shard ${{ matrix.shard }} --of ${{ needs.plan.outputs.of }} --only "$IDS" --seeds "$SEEDS" --offset "$OFFSET" --out out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          if-no-files-found: ignore
+          name: sons-${{ matrix.shard }}
+          path: out/final
+
+  deposer:
+    needs: generer
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dl
+      - name: Déposer les sons dans le dépôt
+        run: |
+          mkdir -p assets/sons-gen
+          find dl -type f \( -name '*.ogg' -o -name '*.json' \) -exec cp {} assets/sons-gen/ \;
+          ls assets/sons-gen | wc -l
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/sons-gen
+          git commit -m "Sons générés par Stable Audio Open Small (GitHub Actions)" || echo "Rien de nouveau"
+          git push
