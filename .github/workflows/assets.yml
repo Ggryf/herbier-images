@@ -19,7 +19,7 @@ concurrency:
 jobs:
   generer:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       matrix:
@@ -41,7 +41,7 @@ jobs:
           key: modeles-lcm-dreamshaper-v7-isnet
       - name: Générer
         # Arrêt propre avant la limite de la machine, pour garder les images déjà prêtes
-        timeout-minutes: 45
+        timeout-minutes: 80
         continue-on-error: true
         run: python tools/assets/generate.py --shard ${{ matrix.shard }} --of 8 --out out
       - uses: actions/upload-artifact@v4
