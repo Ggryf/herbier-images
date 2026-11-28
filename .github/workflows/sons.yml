@@ -114,4 +114,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/sons-gen
           git commit -m "Sons générés par Stable Audio Open Small (GitHub Actions)" || echo "Rien de nouveau"
+          git pull --rebase origin main || true
           git push

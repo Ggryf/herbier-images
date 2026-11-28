@@ -1,0 +1,36 @@
+# Récupère les images et les sons d'une génération déjà terminée (si son dépôt final a échoué)
+# et les enregistre dans le dépôt. À lancer à la main avec le numéro de la génération.
+name: Récupérer une génération
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Numéro de la génération (run id)'
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  recuperer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: dl
+      - name: Enregistrer
+        run: |
+          mkdir -p assets/gen assets/sons-gen
+          find dl -name '*.webp' -exec cp {} assets/gen/ \;
+          find dl \( -name '*.ogg' -o -name 'rapport-*.json' \) -exec cp {} assets/sons-gen/ \;
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "Génération ${{ inputs.run_id }} récupérée" || echo "Rien de nouveau"
+          git pull --rebase origin main || true
+          git push
