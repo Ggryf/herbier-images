@@ -1,0 +1,14 @@
+[
+ {
+  "name": "ambiance-jour-1",
+  "seconds": 5.2,
+  "rms": 0.0535,
+  "kb": 77
+ },
+ {
+  "name": "saison-ete-1",
+  "seconds": 5.15,
+  "rms": 0.1084,
+  "kb": 86
+ }
+]

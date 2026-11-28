@@ -1,0 +1,14 @@
+[
+ {
+  "name": "ambiance-pluie-0",
+  "seconds": 4.55,
+  "rms": 0.0146,
+  "kb": 76
+ },
+ {
+  "name": "saison-hiver-0",
+  "seconds": 5.05,
+  "rms": 0.1943,
+  "kb": 72
+ }
+]

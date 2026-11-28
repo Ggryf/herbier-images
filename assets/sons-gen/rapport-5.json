@@ -1,0 +1,14 @@
+[
+ {
+  "name": "ambiance-nuit-1",
+  "seconds": 5.2,
+  "rms": 0.197,
+  "kb": 61
+ },
+ {
+  "name": "saison-automne-1",
+  "seconds": 5.2,
+  "rms": 0.0279,
+  "kb": 85
+ }
+]
