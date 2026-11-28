@@ -3,9 +3,9 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  11,
-  22,
-  33
+  5,
+  55,
+  555
  ],
  "assets": [
   {
@@ -83,43 +83,43 @@
    "cut": false,
    "size": 720,
    "init": "init/fond-jardin.png",
-   "strength": 0.5,
+   "strength": 0.66,
    "steps": 8
   },
   {
    "id": "fond-jardin-jour",
    "kind": "fond",
-   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, in bright daylight, clear blue sky with soft white clouds, warm sunlight, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, in bright midday daylight, bright blue sky with fluffy white clouds, vivid green grass, sunny and cheerful, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-jardin.png",
-   "strength": 0.5,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-jardin-nuit",
    "kind": "fond",
-   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, at night, deep blue night sky full of stars, moonlight, glowing windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, at night, dark deep blue night sky full of stars and a crescent moon, blue moonlight, dark landscape, glowing warm windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-jardin.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-jardin-pluie",
    "kind": "fond",
-   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, in gentle rain, grey cloudy sky, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a cozy cottage garden with a small wooden cottage with a red roof, rolling green hills and trees, flowers in front, in heavy gentle rain, overcast dark grey sky, visible rain streaks, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-jardin.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
@@ -131,43 +131,43 @@
    "cut": false,
    "size": 720,
    "init": "init/fond-prairie.png",
-   "strength": 0.5,
+   "strength": 0.66,
    "steps": 8
   },
   {
    "id": "fond-prairie-jour",
    "kind": "fond",
-   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, in bright daylight, clear blue sky with soft white clouds, warm sunlight, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, in bright midday daylight, bright blue sky with fluffy white clouds, vivid green grass, sunny and cheerful, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-prairie.png",
-   "strength": 0.5,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-prairie-nuit",
    "kind": "fond",
-   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, at night, deep blue night sky full of stars, moonlight, glowing windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, at night, dark deep blue night sky full of stars and a crescent moon, blue moonlight, dark landscape, glowing warm windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-prairie.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-prairie-pluie",
    "kind": "fond",
-   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, in gentle rain, grey cloudy sky, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a wide green meadow with a big rounded hill covered in trees, blue mountains far away, wild flowers in front, in heavy gentle rain, overcast dark grey sky, visible rain streaks, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-prairie.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
@@ -179,43 +179,43 @@
    "cut": false,
    "size": 720,
    "init": "init/fond-foret.png",
-   "strength": 0.5,
+   "strength": 0.66,
    "steps": 8
   },
   {
    "id": "fond-foret-jour",
    "kind": "fond",
-   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, in bright daylight, clear blue sky with soft white clouds, warm sunlight, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, in bright midday daylight, bright blue sky with fluffy white clouds, vivid green grass, sunny and cheerful, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-foret.png",
-   "strength": 0.5,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-foret-nuit",
    "kind": "fond",
-   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, at night, deep blue night sky full of stars, moonlight, glowing windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, at night, dark deep blue night sky full of stars and a crescent moon, blue moonlight, dark landscape, glowing warm windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-foret.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-foret-pluie",
    "kind": "fond",
-   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, in gentle rain, grey cloudy sky, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a deep enchanted forest of tall old trees with a dirt path in the middle, ferns and moss, in heavy gentle rain, overcast dark grey sky, visible rain streaks, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-foret.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
@@ -227,43 +227,43 @@
    "cut": false,
    "size": 720,
    "init": "init/fond-grotte.png",
-   "strength": 0.5,
+   "strength": 0.66,
    "steps": 8
   },
   {
    "id": "fond-grotte-jour",
    "kind": "fond",
-   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, in bright daylight, clear blue sky with soft white clouds, warm sunlight, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, in bright midday daylight, bright blue sky with fluffy white clouds, vivid green grass, sunny and cheerful, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-grotte.png",
-   "strength": 0.5,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-grotte-nuit",
    "kind": "fond",
-   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, at night, deep blue night sky full of stars, moonlight, glowing windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, at night, dark deep blue night sky full of stars and a crescent moon, blue moonlight, dark landscape, glowing warm windows and fireflies, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-grotte.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
    "id": "fond-grotte-pluie",
    "kind": "fond",
-   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, in gentle rain, grey cloudy sky, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "prompt": "a huge magical moon cave with blue crystals and a round opening in the rock showing the sky, in heavy gentle rain, overcast dark grey sky, visible rain streaks, falling raindrops, wet glistening leaves, soft muted colours, wide panoramic 2D mobile game background, hand-painted storybook illustration, soft gouache, no characters, no text",
    "w": 768,
    "h": 320,
    "cut": false,
    "size": 720,
    "init": "init/fond-grotte.png",
-   "strength": 0.55,
+   "strength": 0.74,
    "steps": 8
   },
   {
@@ -385,7 +385,7 @@
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 0,
+ "variant_offset": 10,
  "only": [
   "fond-jardin-aube",
   "fond-jardin-jour",
@@ -402,19 +402,6 @@
   "fond-grotte-aube",
   "fond-grotte-jour",
   "fond-grotte-nuit",
-  "fond-grotte-pluie",
-  "fiole-ronde",
-  "fiole-coeur",
-  "fiole-longue",
-  "fiole-carree",
-  "fiole-goutte",
-  "villageois-luce",
-  "decor-rucher",
-  "talent-main-verte",
-  "talent-alchimie",
-  "talent-coeur",
-  "talent-recolte",
-  "talent-lune",
-  "talent-meteo"
+  "fond-grotte-pluie"
  ]
 }
