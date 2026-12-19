@@ -3,9 +3,9 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  5,
-  55,
-  555
+  21,
+  42,
+  63
  ],
  "assets": [
   {
@@ -382,26 +382,280 @@
    "h": 512,
    "cut": true,
    "size": 192
+  },
+  {
+   "id": "mandragore",
+   "kind": "ingredient",
+   "prompt": "a cute mandrake root with a tiny grumpy face and a tuft of green leaves on top, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "trefle",
+   "kind": "ingredient",
+   "prompt": "a lucky four-leaf clover glowing softly with tiny sparkles, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "lysbraise",
+   "kind": "ingredient",
+   "prompt": "an ember lily flower with glowing orange and red petals like embers, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "orchidee",
+   "kind": "ingredient",
+   "prompt": "a ghostly translucent pale lavender orchid flower glowing faintly, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "mousseciel",
+   "kind": "ingredient",
+   "prompt": "a small round clump of sky-blue moss with tiny glowing stars in it, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "givrefleur",
+   "kind": "ingredient",
+   "prompt": "a delicate frost flower made of pale blue ice crystals, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "quartz",
+   "kind": "ingredient",
+   "prompt": "a small rose quartz crystal cluster, soft pink, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "ambre",
+   "kind": "ingredient",
+   "prompt": "a polished piece of golden amber with a tiny leaf trapped inside, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "seletoile",
+   "kind": "ingredient",
+   "prompt": "a small heap of sparkling star-shaped salt crystals, white and gold, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "obsidienne",
+   "kind": "ingredient",
+   "prompt": "a glossy black obsidian stone with a purple shimmer, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "soufre",
+   "kind": "ingredient",
+   "prompt": "a bright yellow sulfur crystal chunk, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "comete",
+   "kind": "ingredient",
+   "prompt": "a small pile of glowing blue comet dust with sparkles and a tiny trail, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "ecaille",
+   "kind": "ingredient",
+   "prompt": "a single shiny red-orange baby dragon scale, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "plume",
+   "kind": "ingredient",
+   "prompt": "a single large golden-brown griffin feather, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "larme",
+   "kind": "ingredient",
+   "prompt": "a mermaid tear, a pearly sea-blue teardrop gem, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "crin",
+   "kind": "ingredient",
+   "prompt": "a curled lock of shimmering silver-white unicorn hair tied with a ribbon, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "mue",
+   "kind": "ingredient",
+   "prompt": "a shed salamander skin, glossy translucent orange with dark spots, curled, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "cendre",
+   "kind": "ingredient",
+   "prompt": "a small pile of glowing phoenix ash with tiny golden flames, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "seve",
+   "kind": "ingredient",
+   "prompt": "a drop of glowing golden sap on a green leaf, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "creature-dragonnet",
+   "kind": "creature",
+   "prompt": "a cute small baby dragon, red-orange, sitting, big friendly eyes, tiny wings, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "creature-griffon",
+   "kind": "creature",
+   "prompt": "a cute small baby griffin with golden feathers, an eagle head and a lion body, sitting, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "creature-sirene",
+   "kind": "creature",
+   "prompt": "a cute little mermaid with a teal tail sitting on a round mossy rock, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "creature-licorne",
+   "kind": "creature",
+   "prompt": "a cute small white unicorn foal with a silver mane and a pearly horn, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "creature-salamandre",
+   "kind": "creature",
+   "prompt": "a cute fire salamander lizard, orange with dark spots, softly glowing, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "creature-phenix",
+   "kind": "creature",
+   "prompt": "a cute small phoenix bird with flaming red and golden feathers, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 256
+  },
+  {
+   "id": "lieu-ruisseau",
+   "kind": "lieu",
+   "prompt": "a peaceful forest stream with round stones, ferns and wild flowers, soft morning light, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "w": 512,
+   "h": 320,
+   "cut": false,
+   "size": 480
+  },
+  {
+   "id": "lieu-mine",
+   "kind": "lieu",
+   "prompt": "an old abandoned mine entrance in a hillside with wooden beams, hanging lanterns and glowing blue crystals, hand-painted storybook illustration, soft gouache, no characters, no text",
+   "w": 512,
+   "h": 320,
+   "cut": false,
+   "size": 480
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 10,
+ "variant_offset": 0,
  "only": [
-  "fond-jardin-aube",
-  "fond-jardin-jour",
-  "fond-jardin-nuit",
-  "fond-jardin-pluie",
-  "fond-prairie-aube",
-  "fond-prairie-jour",
-  "fond-prairie-nuit",
-  "fond-prairie-pluie",
-  "fond-foret-aube",
-  "fond-foret-jour",
-  "fond-foret-nuit",
-  "fond-foret-pluie",
-  "fond-grotte-aube",
-  "fond-grotte-jour",
-  "fond-grotte-nuit",
-  "fond-grotte-pluie"
+  "mandragore",
+  "trefle",
+  "lysbraise",
+  "orchidee",
+  "mousseciel",
+  "givrefleur",
+  "quartz",
+  "ambre",
+  "seletoile",
+  "obsidienne",
+  "soufre",
+  "comete",
+  "ecaille",
+  "plume",
+  "larme",
+  "crin",
+  "mue",
+  "cendre",
+  "seve",
+  "creature-dragonnet",
+  "creature-griffon",
+  "creature-sirene",
+  "creature-licorne",
+  "creature-salamandre",
+  "creature-phenix",
+  "lieu-ruisseau",
+  "lieu-mine"
  ]
 }
