@@ -3,9 +3,9 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  21,
-  42,
-  63
+  11,
+  33,
+  55
  ],
  "assets": [
   {
@@ -395,7 +395,7 @@
   {
    "id": "trefle",
    "kind": "ingredient",
-   "prompt": "a lucky four-leaf clover glowing softly with tiny sparkles, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "a single four-leaf clover with heart-shaped bright green leaves and a tiny golden glow, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -422,7 +422,7 @@
   {
    "id": "mousseciel",
    "kind": "ingredient",
-   "prompt": "a small round clump of sky-blue moss with tiny glowing stars in it, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "a round fluffy cushion of pale sky-blue moss with tiny star-shaped white flowers, soft clump, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -431,7 +431,7 @@
   {
    "id": "givrefleur",
    "kind": "ingredient",
-   "prompt": "a delicate frost flower made of pale blue ice crystals, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "a single delicate flower made of ice crystals with frosty pale blue translucent petals and a thin stem, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -458,7 +458,7 @@
   {
    "id": "seletoile",
    "kind": "ingredient",
-   "prompt": "a small heap of sparkling star-shaped salt crystals, white and gold, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "a small heap of sparkling white star-shaped salt crystals in a tiny wooden scoop, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -485,7 +485,7 @@
   {
    "id": "comete",
    "kind": "ingredient",
-   "prompt": "a small pile of glowing blue comet dust with sparkles and a tiny trail, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "a small heap of glowing blue and violet cosmic dust powder with sparkles and tiny stars, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -494,7 +494,7 @@
   {
    "id": "ecaille",
    "kind": "ingredient",
-   "prompt": "a single shiny red-orange baby dragon scale, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "one single glossy red-orange scale shaped like a large rounded shield-shaped fish scale, gem-like shine, thick and chunky, lying flat, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -503,7 +503,7 @@
   {
    "id": "plume",
    "kind": "ingredient",
-   "prompt": "a single large golden-brown griffin feather, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "one single long golden-brown feather with soft striped barbs and a white quill, diagonal, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -512,7 +512,7 @@
   {
    "id": "larme",
    "kind": "ingredient",
-   "prompt": "a mermaid tear, a pearly sea-blue teardrop gem, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "one single glowing aquamarine pearl shaped like a teardrop, shiny and translucent, tiny sparkles, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -521,7 +521,7 @@
   {
    "id": "crin",
    "kind": "ingredient",
-   "prompt": "a curled lock of shimmering silver-white unicorn hair tied with a ribbon, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "one long curly lock of shimmering silver-white hair tied in the middle with a small blue ribbon, like a skein of yarn, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -530,7 +530,7 @@
   {
    "id": "mue",
    "kind": "ingredient",
-   "prompt": "a shed salamander skin, glossy translucent orange with dark spots, curled, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "a curled piece of shed translucent orange lizard skin, papery and delicate, glowing faintly warm, like a crumpled leaf, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -539,7 +539,7 @@
   {
    "id": "cendre",
    "kind": "ingredient",
-   "prompt": "a small pile of glowing phoenix ash with tiny golden flames, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, magical glow, clean readable silhouette, centered, whole object visible, no text, isolated on a plain dark night blue background",
+   "prompt": "a small stone dish filled with glowing golden ash and tiny bright embers, warm sparks, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -548,7 +548,7 @@
   {
    "id": "seve",
    "kind": "ingredient",
-   "prompt": "a drop of glowing golden sap on a green leaf, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no text, isolated on plain white background",
+   "prompt": "one big glowing drop of golden amber sap, shiny like honey, with sparkles, teardrop shape, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
@@ -628,20 +628,8 @@
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 0,
+ "variant_offset": 3,
  "only": [
-  "mandragore",
-  "trefle",
-  "lysbraise",
-  "orchidee",
-  "mousseciel",
-  "givrefleur",
-  "quartz",
-  "ambre",
-  "seletoile",
-  "obsidienne",
-  "soufre",
-  "comete",
   "ecaille",
   "plume",
   "larme",
@@ -649,13 +637,10 @@
   "mue",
   "cendre",
   "seve",
-  "creature-dragonnet",
-  "creature-griffon",
-  "creature-sirene",
-  "creature-licorne",
-  "creature-salamandre",
-  "creature-phenix",
-  "lieu-ruisseau",
-  "lieu-mine"
+  "mousseciel",
+  "seletoile",
+  "comete",
+  "givrefleur",
+  "trefle"
  ]
 }
