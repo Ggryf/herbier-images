@@ -3,9 +3,9 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  11,
-  33,
-  55
+  5,
+  15,
+  25
  ],
  "assets": [
   {
@@ -494,11 +494,14 @@
   {
    "id": "ecaille",
    "kind": "ingredient",
-   "prompt": "one single glossy red-orange scale shaped like a large rounded shield-shaped fish scale, gem-like shine, thick and chunky, lying flat, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
+   "prompt": "one single glossy red-orange dragon scale, rounded shield shape, gem-like shine, thick and chunky, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no face, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 192
+   "size": 192,
+   "init": "init/ecaille.png",
+   "strength": 0.62,
+   "steps": 8
   },
   {
    "id": "plume",
@@ -521,20 +524,26 @@
   {
    "id": "crin",
    "kind": "ingredient",
-   "prompt": "one long curly lock of shimmering silver-white hair tied in the middle with a small blue ribbon, like a skein of yarn, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
+   "prompt": "one curly lock of shimmering silver unicorn hair tied with a small blue ribbon, magical sparkles, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no face, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 192
+   "size": 192,
+   "init": "init/crin.png",
+   "strength": 0.6,
+   "steps": 8
   },
   {
    "id": "mue",
    "kind": "ingredient",
-   "prompt": "a curled piece of shed translucent orange lizard skin, papery and delicate, glowing faintly warm, like a crumpled leaf, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no book, no text, isolated on plain white background",
+   "prompt": "a curled piece of shed orange salamander skin, translucent and papery, with a pattern of small scales, glowing faintly warm, cozy fantasy mobile game item icon, hand-painted storybook illustration, soft gouache texture, simple single object, clean readable silhouette, centered, whole object visible, no animal, no creature, no person, no face, no book, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 192
+   "size": 192,
+   "init": "init/mue.png",
+   "strength": 0.62,
+   "steps": 8
   },
   {
    "id": "cendre",
@@ -628,19 +637,10 @@
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 3,
+ "variant_offset": 6,
  "only": [
   "ecaille",
-  "plume",
-  "larme",
   "crin",
-  "mue",
-  "cendre",
-  "seve",
-  "mousseciel",
-  "seletoile",
-  "comete",
-  "givrefleur",
-  "trefle"
+  "mue"
  ]
 }
