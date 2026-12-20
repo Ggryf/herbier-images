@@ -3,9 +3,10 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  5,
-  15,
-  25
+  21,
+  42,
+  63,
+  84
  ],
  "assets": [
   {
@@ -634,13 +635,100 @@
    "h": 320,
    "cut": false,
    "size": 480
+  },
+  {
+   "id": "villageois-gaspard",
+   "kind": "portrait",
+   "prompt": "head and shoulders portrait of a plump kind old village mayor with a huge white walrus mustache, rosy cheeks, a slightly too small black top hat, a red sash over a green waistcoat, a golden pocket watch chain, flustered warm smile, cozy fantasy village character, hand-painted storybook illustration, soft gouache, warm light, simple soft pastel background",
+   "w": 512,
+   "h": 512,
+   "cut": false,
+   "size": 256
+  },
+  {
+   "id": "villageois-jules",
+   "kind": "portrait",
+   "prompt": "head and shoulders portrait of a cheerful nine year old boy with messy copper red hair, freckles, a gap-toothed grin, a knitted green scarf, holding a small glass jar with a glowing firefly, cozy fantasy village character, hand-painted storybook illustration, soft gouache, warm light, simple soft pastel background",
+   "w": 512,
+   "h": 512,
+   "cut": false,
+   "size": 256
+  },
+  {
+   "id": "villageois-basile",
+   "kind": "portrait",
+   "prompt": "head and shoulders portrait of a jolly traveling peddler man in his fifties with a bushy salt-and-pepper beard, a wide-brimmed patched hat with a pheasant feather, a patchwork coat with many pockets, a big backpack with pots and trinkets, twinkling eyes, cozy fantasy village character, hand-painted storybook illustration, soft gouache, warm light, simple soft pastel background",
+   "w": 512,
+   "h": 512,
+   "cut": false,
+   "size": 256
+  },
+  {
+   "id": "villageois-celeste",
+   "kind": "portrait",
+   "prompt": "head and shoulders portrait of a dreamy young woman astronomer with dark brown skin, short curly black hair with tiny silver star hairpins, round brass glasses, a deep midnight blue cape embroidered with golden constellations, gentle smile, cozy fantasy village character, hand-painted storybook illustration, soft gouache, warm light, simple soft pastel background",
+   "w": 512,
+   "h": 512,
+   "cut": false,
+   "size": 256
+  },
+  {
+   "id": "decor-cloche",
+   "kind": "decor",
+   "prompt": "a small bronze village bell hanging in a little wooden frame with a red ribbon and a few flowers, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "decor-cerfvolant",
+   "kind": "decor",
+   "prompt": "a cute paper kite shaped like a small red dragon with a long ribbon tail, propped on a wooden stick, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "decor-charrette",
+   "kind": "decor",
+   "prompt": "a small colorful peddler wooden cart with a striped canopy, full of pots, bottles, lanterns and trinkets, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "decor-lunette",
+   "kind": "decor",
+   "prompt": "a small brass telescope on a wooden tripod with tiny golden stars around it, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
+  },
+  {
+   "id": "decor-lanternes",
+   "kind": "decor",
+   "prompt": "a wooden post with three glowing round paper lanterns in warm orange, pink and yellow, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "w": 512,
+   "h": 512,
+   "cut": true,
+   "size": 192
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 6,
+ "variant_offset": 0,
  "only": [
-  "ecaille",
-  "crin",
-  "mue"
+  "villageois-gaspard",
+  "villageois-jules",
+  "villageois-basile",
+  "villageois-celeste",
+  "decor-cloche",
+  "decor-cerfvolant",
+  "decor-charrette",
+  "decor-lunette",
+  "decor-lanternes"
  ]
 }
