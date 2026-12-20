@@ -3,10 +3,9 @@
  "steps": 6,
  "guidance": 8.0,
  "seeds": [
-  21,
-  42,
-  63,
-  84
+  5,
+  15,
+  25
  ],
  "assets": [
   {
@@ -675,20 +674,26 @@
   {
    "id": "decor-cloche",
    "kind": "decor",
-   "prompt": "a small bronze village bell hanging in a little wooden frame with a red ribbon and a few flowers, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "prompt": "a small shiny bronze bell hanging from a little wooden frame with two posts, a red ribbon bow on the bell, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 192
+   "size": 192,
+   "init": "init/decor-cloche.png",
+   "strength": 0.6,
+   "steps": 8
   },
   {
    "id": "decor-cerfvolant",
    "kind": "decor",
-   "prompt": "a cute paper kite shaped like a small red dragon with a long ribbon tail, propped on a wooden stick, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
+   "prompt": "a red diamond-shaped paper kite with a cute painted dragon face, a long yellow ribbon tail with little bows, cozy fantasy mobile game asset, hand-painted storybook illustration, soft gouache texture, warm magical palette, cute chunky shapes, clean readable silhouette, centered, whole object visible, no ground, no text, isolated on plain white background",
    "w": 512,
    "h": 512,
    "cut": true,
-   "size": 192
+   "size": 192,
+   "init": "init/decor-cerfvolant.png",
+   "strength": 0.6,
+   "steps": 8
   },
   {
    "id": "decor-charrette",
@@ -719,16 +724,9 @@
   }
  ],
  "note": "Troisième passe : 4 images, variantes 5 à 8.",
- "variant_offset": 0,
+ "variant_offset": 4,
  "only": [
-  "villageois-gaspard",
-  "villageois-jules",
-  "villageois-basile",
-  "villageois-celeste",
   "decor-cloche",
-  "decor-cerfvolant",
-  "decor-charrette",
-  "decor-lunette",
-  "decor-lanternes"
+  "decor-cerfvolant"
  ]
 }
